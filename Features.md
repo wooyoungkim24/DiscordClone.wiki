@@ -12,4 +12,4 @@
 * Users can add friends based on a friend code, and see all of their current friends, as well as remove any. (friend code is just user Id)
 * Users can then create chat rooms based on friends they want to specifically add
 
-Servers and Text Channel will be my main two features, and voice channels, direct messaging will be my bonuses. Friends will be something inherit to make the project work
+Servers and Text Channel will be my main two features, while voice channels and direct messaging will be my bonuses. Friends will be something inherit to make the project work
